@@ -1,0 +1,283 @@
+{
+ "chapters": [
+  {
+   "slug": "ch00",
+   "file": "pdf/ch00.pdf",
+   "label": "序章 文字",
+   "sub": "01–03",
+   "units": 3,
+   "pages": 3,
+   "mb": 0.6,
+   "from": "01",
+   "to": "03"
+  },
+  {
+   "slug": "ch01a",
+   "file": "pdf/ch01a.pdf",
+   "label": "第1章 基本の文（04–12）",
+   "sub": "9単元",
+   "units": 9,
+   "pages": 41,
+   "mb": 4.0,
+   "from": "04",
+   "to": "12"
+  },
+  {
+   "slug": "ch01b",
+   "file": "pdf/ch01b.pdf",
+   "label": "第1章 基本の文（13–21）",
+   "sub": "9単元",
+   "units": 9,
+   "pages": 41,
+   "mb": 4.4,
+   "from": "13",
+   "to": "21"
+  },
+  {
+   "slug": "ch01c",
+   "file": "pdf/ch01c.pdf",
+   "label": "第1章 基本の文（22–30）",
+   "sub": "9単元",
+   "units": 9,
+   "pages": 30,
+   "mb": 3.5,
+   "from": "22",
+   "to": "30"
+  },
+  {
+   "slug": "ch02",
+   "file": "pdf/ch02.pdf",
+   "label": "第2章 きもちを つたえる",
+   "sub": "31–41",
+   "units": 11,
+   "pages": 11,
+   "mb": 1.6,
+   "from": "31",
+   "to": "41"
+  },
+  {
+   "slug": "ch03",
+   "file": "pdf/ch03.pdf",
+   "label": "第3章 すき・くらべる",
+   "sub": "42–55",
+   "units": 14,
+   "pages": 14,
+   "mb": 2.0,
+   "from": "42",
+   "to": "55"
+  },
+  {
+   "slug": "ch04",
+   "file": "pdf/ch04.pdf",
+   "label": "第4章 ようす・すいそく",
+   "sub": "56–67",
+   "units": 12,
+   "pages": 12,
+   "mb": 1.7,
+   "from": "56",
+   "to": "67"
+  },
+  {
+   "slug": "ch05a",
+   "file": "pdf/ch05a.pdf",
+   "label": "第5章 時・文を つなぐ（68–76）",
+   "sub": "9単元",
+   "units": 9,
+   "pages": 9,
+   "mb": 1.4,
+   "from": "68",
+   "to": "76"
+  },
+  {
+   "slug": "ch05b",
+   "file": "pdf/ch05b.pdf",
+   "label": "第5章 時・文を つなぐ（77–85）",
+   "sub": "9単元",
+   "units": 9,
+   "pages": 9,
+   "mb": 1.4,
+   "from": "77",
+   "to": "85"
+  },
+  {
+   "slug": "ch05c",
+   "file": "pdf/ch05c.pdf",
+   "label": "第5章 時・文を つなぐ（86–88）",
+   "sub": "3単元",
+   "units": 3,
+   "pages": 3,
+   "mb": 0.6,
+   "from": "86",
+   "to": "88"
+  },
+  {
+   "slug": "ch06",
+   "file": "pdf/ch06.pdf",
+   "label": "第6章 動詞の かたち",
+   "sub": "89–99",
+   "units": 11,
+   "pages": 11,
+   "mb": 1.8,
+   "from": "89",
+   "to": "99"
+  },
+  {
+   "slug": "ch07",
+   "file": "pdf/ch07.pdf",
+   "label": "第7章 する・させる・される",
+   "sub": "100–102",
+   "units": 3,
+   "pages": 3,
+   "mb": 0.5,
+   "from": "100",
+   "to": "102"
+  },
+  {
+   "slug": "ch08",
+   "file": "pdf/ch08.pdf",
+   "label": "第8章 たのむ・きんし",
+   "sub": "103–112",
+   "units": 10,
+   "pages": 10,
+   "mb": 1.4,
+   "from": "103",
+   "to": "112"
+  },
+  {
+   "slug": "ch09",
+   "file": "pdf/ch09.pdf",
+   "label": "第9章 すすめる・あいさつ",
+   "sub": "113–116",
+   "units": 4,
+   "pages": 4,
+   "mb": 0.6,
+   "from": "113",
+   "to": "116"
+  },
+  {
+   "slug": "ch10",
+   "file": "pdf/ch10.pdf",
+   "label": "第10章 ていどの ことば",
+   "sub": "117–121",
+   "units": 5,
+   "pages": 5,
+   "mb": 0.8,
+   "from": "117",
+   "to": "121"
+  },
+  {
+   "slug": "ch11",
+   "file": "pdf/ch11.pdf",
+   "label": "第11章 敬語",
+   "sub": "122–123",
+   "units": 2,
+   "pages": 2,
+   "mb": 0.4,
+   "from": "122",
+   "to": "123"
+  },
+  {
+   "slug": "kanmatsu",
+   "file": "pdf/kanmatsu.pdf",
+   "label": "巻末",
+   "sub": "124–124",
+   "units": 1,
+   "pages": 2,
+   "mb": 0.7,
+   "from": "124",
+   "to": "124"
+  }
+ ],
+ "levels": [
+  {
+   "slug": "n5",
+   "file": "pdf/n5.pdf",
+   "label": "N5",
+   "sub": "N5の単元だけ",
+   "units": 58,
+   "pages": 135,
+   "mb": 13.9,
+   "from": "01",
+   "to": "121"
+  },
+  {
+   "slug": "n4",
+   "file": "pdf/n4.pdf",
+   "label": "N4",
+   "sub": "N4の単元だけ",
+   "units": 65,
+   "pages": 73,
+   "mb": 9.0,
+   "from": "17",
+   "to": "123"
+  }
+ ],
+ "scenes": [
+  {
+   "slug": "scene-mensetsu",
+   "file": "pdf/scene-mensetsu.pdf",
+   "label": "面接",
+   "sub": "20単元",
+   "units": 20,
+   "pages": 40,
+   "mb": 4.7,
+   "from": "05",
+   "to": "123"
+  },
+  {
+   "slug": "scene-kaimono",
+   "file": "pdf/scene-kaimono.pdf",
+   "label": "買い物",
+   "sub": "28単元",
+   "units": 28,
+   "pages": 53,
+   "mb": 6.1,
+   "from": "04",
+   "to": "121"
+  },
+  {
+   "slug": "scene-byouin",
+   "file": "pdf/scene-byouin.pdf",
+   "label": "病院",
+   "sub": "6単元",
+   "units": 6,
+   "pages": 10,
+   "mb": 1.4,
+   "from": "19",
+   "to": "106"
+  },
+  {
+   "slug": "scene-yakusho",
+   "file": "pdf/scene-yakusho.pdf",
+   "label": "役所",
+   "sub": "8単元",
+   "units": 8,
+   "pages": 12,
+   "mb": 1.7,
+   "from": "24",
+   "to": "112"
+  },
+  {
+   "slug": "scene-denwa",
+   "file": "pdf/scene-denwa.pdf",
+   "label": "電話メール",
+   "sub": "4単元",
+   "units": 4,
+   "pages": 8,
+   "mb": 1.2,
+   "from": "15",
+   "to": "88"
+  }
+ ],
+ "full": {
+  "slug": "golden-rules-full",
+  "file": "pdf/golden-rules-full.pdf",
+  "label": "ぜんぶ",
+  "sub": "全124単元",
+  "units": 124,
+  "pages": 210,
+  "mb": 22.4,
+  "from": "01",
+  "to": "124"
+ }
+}
